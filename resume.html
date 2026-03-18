@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Student Portfolio</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: white;
+}
+
+/* Modal Background */
+.modal-container {
+    width: 90%;
+    max-width: 900px;
+    margin: 40px auto;
+    border: 6px solid #070f0f;
+    padding: 20px;
+    background-color: lightpink;
+}
+
+/* Header */
+.header {
+    text-align: center;
+    padding: 20px;
+    border-bottom: 3px solid #1d2525;
+}
+
+/* Profile Image */
+.profile-pic {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    display: block;
+    margin: 0 auto 15px auto;
+    border: 4px solid white;
+}
+
+.header h1 {
+    color: white;
+    margin: 5px;
+}
+
+.header h3, .header p {
+    color: #272f2f;
+    margin: 5px;
+}
+
+/* Navbar */
+.navbar {
+    text-align: center;
+    padding: 15px;
+    border-bottom: 3px solid #758482;
+}
+
+.navbar a {
+    color: #1d2626;
+    text-decoration: none;
+    margin: 15px;
+    font-weight: bold;
+    padding: 6px 10px;
+    border: 1px solid #1a3a3a;
+}
+
+.navbar a:hover {
+    background-color: #00b3b3;
+    color: rgb(228, 149, 197);
+}
+
+/* Sections */
+section {
+    margin-top: 20px;
+}
+
+.card {
+    background-color: grey;
+    padding: 20px;
+    margin-bottom: 20px;
+    border: 2px solid #384747;
+}
+
+h2 {
+    color: white;
+    border-bottom: 2px solid #212f2f;
+    padding-bottom: 5px;
+}
+
+p, li {
+    color: #d9fdfd;
+}
+
+/* Table */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+table, th, td {
+    border: 1px solid #333;
+}
+
+th, td {
+    padding: 12px;
+    text-align: center;
+}
+
+th {
+    background: #0899be;
+    color: white;
+}
+
+/* Footer */
+.footer {
+    text-align: center;
+    padding: 15px;
+    border-top: 3px solid #2c3232;
+    color: #e600c0;
+}
+</style>
+</head>
+
+<body>
+
+<div class="modal-container">
+
+<div class="header">
+    <img src="Archana.jpg" alt="Profile Picture" class="profile-pic">
+    <h1>Kothakapu Archanareddy</h1>
+    <h3>UG Student | B.Tech CSE</h3>
+    <p>KL University | 2025 - 2029</p>
+</div>
+
+<div class="navbar">
+    <a href="#career">Career</a>
+    <a href="#education">Education</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+</div>
+
+<section id="career">
+    <div class="card">
+        <h2>Career Objective</h2>
+        <p>
+            Motivated B.Tech CSE student interested in Frontend Development 
+            and Programming. Aiming to build user-friendly websites and 
+            improve problem-solving skills.
+        </p>
+    </div>
+</section>
+
+<section id="education">
+    <h2>Educational Qualifications</h2>
+
+    <table>
+        <tr>
+            <th>Qualification</th>
+            <th>Institution</th>
+            <th>Year</th>
+            <th>Percentage</th>
+        </tr>
+        <tr>
+            <td>SSC (School)</td>
+            <td>St Anthony's High School</td>
+            <td>2023</td>
+            <td>87%</td>
+        </tr>
+        <tr>
+            <td>Intermediate</td>
+            <td>Sri Vashista Junior College</td>
+            <td>2025</td>
+            <td>94%</td>
+        </tr>
+        <tr>
+            <td>B.Tech (CSE)</td>
+            <td>KL University</td>
+            <td>2025 - 2029</td>
+            <td>--</td>
+        </tr>
+    </table>
+</section>
+
+<section id="skills">
+    <div class="card">
+        <h2>Skills</h2>
+        <ul>
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>Java</li>
+            <li>C</li>
+        </ul>
+    </div>
+</section>
+
+<section id="projects">
+    <div class="card">
+        <h2>Projects</h2>
+        <ul>
+            <li>Student Portfolio Website</li>
+            <li>Login Form</li>
+        </ul>
+    </div>
+</section>
+
+<section id="contact">
+    <div class="card">
+        <h2>Contact</h2>
+        <p>Email: kothakapuArchanareddy@gmail.com</p>
+        <p>LinkedIn: linkedin.com/in/Archanareddy</p>
+    </div>
+</section>
+
+<div class="footer">
+    © 2026 KOTHAKAPU ARCHANA REDDY
+</div>
+
+</div>
+
+</body>
+</html>
